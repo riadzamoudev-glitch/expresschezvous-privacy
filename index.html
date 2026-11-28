@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité – ExpressChezVous</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-main);
+            background-color: var(--bg-page);
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 48px 36px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+        }
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+        .app-badge {
+            display: inline-block;
+            background: #eff6ff;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        h1 {
+            font-size: 2rem;
+            color: #0f172a;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+        .meta-info {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        h2 {
+            font-size: 1.35rem;
+            color: #0f172a;
+            margin-top: 36px;
+            margin-bottom: 14px;
+            font-weight: 700;
+            border-left: 4px solid var(--primary);
+            padding-left: 12px;
+        }
+        h3 {
+            font-size: 1.1rem;
+            color: #1e293b;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        p, li {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .callout {
+            background-color: #f0fdf4;
+            border-left: 4px solid #16a34a;
+            padding: 16px 20px;
+            border-radius: 0 10px 10px 0;
+            margin: 20px 0;
+        }
+        .callout-title {
+            font-weight: 700;
+            color: #166534;
+            margin-bottom: 4px;
+        }
+        .callout-text {
+            color: #15803d;
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+        .contact-box {
+            background-color: #f1f5f9;
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 36px;
+            border: 1px solid var(--border);
+        }
+        .contact-box h3 {
+            margin-top: 0;
+            color: #0f172a;
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            margin-top: 48px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+            border-top: 1px solid var(--border);
+            padding-top: 24px;
+        }
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px 20px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="app-badge">Application Mobile Android</span>
+        <h1>Règles de Confidentialité</h1>
+        <div class="meta-info">
+            <strong>Application :</strong> ExpressChezVous (<code>com.amstagram.expresschezvousapp</code>)<br>
+            <strong>Éditeur / Développeur :</strong> ExpressChezVous<br>
+            <strong>Dernière mise à jour :</strong> 28 novembre 2026
+        </div>
+    </header>
+
+    <section>
+        <h2>1. Introduction</h2>
+        <p>
+            La présente Politique de Confidentialité a pour objectif d'informer les utilisateurs de l'application mobile <strong>ExpressChezVous</strong> de la manière dont leurs données personnelles sont collectées, utilisées, protégées et partagées.
+        </p>
+        <p>
+            Nous attachons une importance primordiale au respect de votre vie privée et à la sécurité de vos informations conformément aux règlements en vigueur, notamment le Règlement Général sur la Protection des Données (RGPD) et le Règlement sur les Données Utilisateur de Google Play.
+        </p>
+    </section>
+
+    <section>
+        <h2>2. Données personnelles et autorisations collectées</h2>
+        <p>Pour assurer le bon fonctionnement de notre service de commande et de livraison, nous collectons les données suivantes :</p>
+
+        <h3>A. Données de localisation géographique (GPS)</h3>
+        <p>
+            L'application demande l'accès à la localisation précise (<code>ACCESS_FINE_LOCATION</code>) et approximative (<code>ACCESS_COARSE_LOCATION</code>).
+        </p>
+        <ul>
+            <li><strong>Finalité :</strong> Déterminer l'adresse exacte de livraison du client, vérifier la couverture de notre zone de service, estimer les frais et le temps d'acheminement, et permettre le suivi en direct de la commande par le client.</li>
+            <li><strong>Usage en arrière-plan :</strong> Les données de géolocalisation ne sont utilisées que pendant l'utilisation active de l'application ou lors d'un suivi de commande en cours. Aucune donnée de localisation n'est collectée à votre insu.</li>
+        </ul>
+
+        <h3>B. Données de compte et d'identification</h3>
+        <ul>
+            <li><strong>Numéro de téléphone :</strong> Utilisé comme identifiant de connexion sécurisé et pour recevoir les alertes SMS / appels concernant la livraison.</li>
+            <li><strong>Nom et adresses de livraison :</strong> Nécessaires à la facturation et à la livraison de vos produits à destination.</li>
+            <li><strong>Historique de commandes :</strong> Produits commandés, statut et suivi des livraisons.</li>
+        </ul>
+
+        <h3>C. Caméra et appareil photo</h3>
+        <p>
+            L'application peut demander l'autorisation d'accéder à l'appareil photo (<code>CAMERA</code>).
+        </p>
+        <ul>
+            <li><strong>Finalité :</strong> Scanner des QR codes / codes-barres lors de la réception de commande ou joindre un justificatif photo en cas de réclamation auprès du service client. L'accès à la caméra n'est déclenché que sur action explicite de votre part.</li>
+        </ul>
+
+        <h3>D. Microphone et Audio (VoIP)</h3>
+        <p>
+            L'application peut demander l'autorisation microphone (<code>RECORD_AUDIO</code>).
+        </p>
+        <ul>
+            <li><strong>Finalité :</strong> Permettre les communications vocales directes (VoIP) entre le client, le livreur ou le support client pour faciliter l'acheminement de la commande. Aucun enregistrement audio permanent n'est conservé.</li>
+        </ul>
+
+        <h3>E. Informations techniques et réseau</h3>
+        <ul>
+            <li>Type d'appareil, version du système d'exploitation Android, adresse IP, journaux de plantage anonymisés (crash reporting) pour améliorer la stabilité technique de l'application.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Utilisation de vos données (Finalités)</h2>
+        <p>Les données collectées sont strictement limitées aux usages suivants :</p>
+        <ul>
+            <li>Traitement, validation et préparation de vos commandes.</li>
+            <li>Acheminement et livraison de vos colis à l'adresse indiquée.</li>
+            <li>Communication du statut de la commande en temps réel via notifications push.</li>
+            <li>Assistance client et résolution d'éventuels litiges de livraison.</li>
+            <li>Prévention de la fraude et sécurisation technique de notre plateforme.</li>
+        </ul>
+        <div class="callout">
+            <div class="callout-title">Garantie Zéro Revente</div>
+            <p class="callout-text">Nous ne vendons, ne louons et ne cédons AUCUNE donnée personnelle à des courtiers de données (data brokers) ni à des régies publicitaires tierces.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. Partage des données avec des tiers</h2>
+        <p>Vos données personnelles ne sont partagées qu'avec des tiers indispensables à la réalisation du service :</p>
+        <ul>
+            <li><strong>Les livreurs partenaires :</strong> Reçoivent uniquement votre nom, numéro de téléphone et adresse de livraison pour effectuer la course.</li>
+            <li><strong>Fournisseurs d'infrastructure cloud :</strong> Hébergement sécurisé de nos serveurs et bases de données avec chiffrement des données.</li>
+            <li><strong>Services cartographiques et d'itinéraires :</strong> Pour le calcul des trajets et du trafic (coordonnées anonymisées).</li>
+            <li><strong>Obligations légales :</strong> Uniquement si requis par la loi, une décision de justice ou une autorité gouvernementale compétente.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Sécurité des données</h2>
+        <p>
+            Nous mettons en œuvre des mesures techniques et organisationnelles rigoureuses pour protéger vos données :
+        </p>
+        <ul>
+            <li>Toutes les communications entre l'application et nos serveurs sont chiffrées de bout en bout via le protocole HTTPS / TLS 1.3 avec certificat SSL valide.</li>
+            <li>L'accès aux bases de données est strictement restreint et protégé par des protocoles d'authentification forts.</li>
+            <li>Mises à jour régulières des composants pour prévenir les failles de sécurité.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>6. Durée de conservation des données</h2>
+        <p>
+            Vos données de compte sont conservées tant que votre compte utilisateur reste actif. Les données relatives aux commandes livrées sont archivées pour une durée conforme aux obligations légales et comptables (généralement 3 à 5 ans), après quoi elles sont définitivement supprimées ou anonymisées.
+        </p>
+    </section>
+
+    <section>
+        <h2>7. Vos droits et suppression de compte (RGPD & Google Play)</h2>
+        <p>
+            Conformément aux lois sur la protection des données, vous disposez des droits suivants concernant vos informations :
+        </p>
+        <ul>
+            <li><strong>Droit d'accès et de rectification :</strong> Vous pouvez consulter et modifier vos coordonnées à tout moment.</li>
+            <li><strong>Droit à l'effacement (Suppression de compte et de données) :</strong> Vous pouvez demander la suppression définitive et complète de votre compte et de l'ensemble de vos données associées.</li>
+            <li><strong>Droit d'opposition et de limitation :</strong> Vous pouvez vous opposer à certains traitements ou retirer vos autorisations (GPS, Caméra, Micro) directement depuis les paramètres Android de votre smartphone.</li>
+        </ul>
+
+        <div class="callout">
+            <div class="callout-title">Comment demander la suppression de votre compte et de vos données ?</div>
+            <p class="callout-text">
+                Pour demander la suppression immédiate de votre compte et de l'ensemble de vos données personnelles, envoyez simplement un email à :<br>
+                👉 <strong><a href="mailto:riadzamoudev@gmail.com?subject=Demande%20de%20suppression%20de%20compte%20ExpressChezVous">riadzamoudev@gmail.com</a></strong><br>
+                avec comme objet <em>« Demande de suppression de compte ExpressChezVous »</em> en précisant le numéro de téléphone associé à votre compte. Votre demande sera traitée sous 48 heures ouvrées.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>8. Protection de la vie privée des enfants</h2>
+        <p>
+            Notre application s'adresse à un public général et ne s'adresse pas aux enfants de moins de 16 ans. Nous ne collectons pas sciemment de données auprès d'enfants. Si nous constatons qu'un mineur nous a fourni des données sans consentement parental, nous supprimerons immédiatement ces informations.
+        </p>
+    </section>
+
+    <section>
+        <h2>9. Modifications de nos règles de confidentialité</h2>
+        <p>
+            Nous pouvons mettre à jour nos règles de confidentialité pour refléter les évolutions de nos services ou des exigences légales. La date de dernière mise à jour en haut de cette page sera actualisée en conséquence.
+        </p>
+    </section>
+
+    <div class="contact-box">
+        <h3>Contactez-nous</h3>
+        <p>Pour toute question ou préoccupation relative à cette politique de confidentialité ou à l'exercice de vos droits :</p>
+        <p>
+            <strong>Responsable de traitement :</strong> ExpressChezVous<br>
+            <strong>Email de contact :</strong> <a href="mailto:riadzamoudev@gmail.com">riadzamoudev@gmail.com</a>
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2026 ExpressChezVous (com.amstagram.expresschezvousapp). Tous droits réservés.
+    </footer>
+</div>
+
+</body>
+</html>
